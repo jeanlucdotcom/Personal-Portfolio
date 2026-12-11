@@ -10,7 +10,7 @@ on:
     branches:
       - main
 
-  workflow_dispatch:    
+  workflow_dispatch:
 
 jobs:
   check-files:
@@ -26,3 +26,11 @@ jobs:
           test -f style.css
           test -f script.js
           echo "All portfolio files exist!"
+
+      - name: Check HTML structure
+        run: |
+          grep -qi '<!DOCTYPE html>' index.html
+          grep -qi '<html' index.html
+          grep -qi '<head' index.html
+          grep -qi '<body' index.html
+          echo "HTML structure check passed!"
