@@ -34,3 +34,5 @@ jobs:
           grep -qi '<head' index.html
           grep -qi '<body' index.html
           echo "HTML structure check passed!"
+
+     
