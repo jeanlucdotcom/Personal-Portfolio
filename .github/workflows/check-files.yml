@@ -34,3 +34,8 @@ jobs:
           grep -qi '<head' index.html
           grep -qi '<body' index.html
           echo "HTML structure check passed!"
+
+      - name: Test workflow failure
+        run: |
+          echo "Starting failure test..."
+          exit 1    
